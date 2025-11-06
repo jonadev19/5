@@ -1,0 +1,8 @@
+<h2>Lista de Estados</h2>
+<ul>
+  @for (estado of estados; track estado.id) {
+    <li>
+      {{estado.nombre}} ({{estado.abreviacion}})
+    </li>
+  }
+</ul>
